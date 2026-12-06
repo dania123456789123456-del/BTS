@@ -1,0 +1,1 @@
+Coloca aquí las imágenes de integrantes y úsalas en el editor con la ruta assets/integrantes/archivo.jpg

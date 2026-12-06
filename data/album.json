@@ -1,0 +1,700 @@
+{
+  "schemaVersion": 1,
+  "revision": 1,
+  "updatedAt": "2026-12-06T00:00:00.000Z",
+  "album": {
+    "title": "BTS Purple Universe",
+    "collectionName": "Colección Borahae",
+    "edition": "Edición n.º 001",
+    "coverImage": "",
+    "welcomeMessage": "Hice este álbum solo para ti. Cada página guarda un pedacito de lo que te hace feliz. Te quiero morado. 💜",
+    "welcomePacks": 10
+  },
+  "sections": [
+    {
+      "sectionId": "historia",
+      "name": "Historia de BTS",
+      "description": "Del debut en 2013 a los grandes escenarios del mundo.",
+      "cover": "",
+      "background": "perla",
+      "accent": "",
+      "order": 0
+    },
+    {
+      "sectionId": "integrantes",
+      "name": "Los siete integrantes",
+      "description": "RM, Jin, SUGA, j-hope, Jimin, V y Jung Kook.",
+      "cover": "",
+      "background": "lavanda",
+      "accent": "",
+      "order": 1
+    },
+    {
+      "sectionId": "personajes",
+      "name": "Personajes y universos",
+      "description": "BT21, TinyTAN y los mundos que acompañan a BTS.",
+      "cover": "",
+      "background": "rosa",
+      "accent": "",
+      "order": 2
+    },
+    {
+      "sectionId": "albumes",
+      "name": "Álbumes musicales",
+      "description": "La discografía principal del grupo.",
+      "cover": "",
+      "background": "perla",
+      "accent": "",
+      "order": 3
+    },
+    {
+      "sectionId": "canciones",
+      "name": "Canciones y eras",
+      "description": "Las canciones que marcaron cada etapa.",
+      "cover": "",
+      "background": "lavanda",
+      "accent": "",
+      "order": 4
+    },
+    {
+      "sectionId": "tours",
+      "name": "Tours y conciertos",
+      "description": "Las giras que llevaron a BTS por todo el mundo.",
+      "cover": "",
+      "background": "noche",
+      "accent": "",
+      "order": 5
+    },
+    {
+      "sectionId": "peru",
+      "name": "BTS en Perú",
+      "description": "Un espacio para tus recuerdos, entradas y momentos de BTS en Perú.",
+      "cover": "",
+      "background": "rosa",
+      "accent": "",
+      "order": 6
+    },
+    {
+      "sectionId": "momentos",
+      "name": "Momentos especiales",
+      "description": "Instantes que ARMY nunca olvida.",
+      "cover": "",
+      "background": "perla",
+      "accent": "",
+      "order": 7
+    },
+    {
+      "sectionId": "photocards",
+      "name": "Photocards",
+      "description": "Una photocard especial por cada integrante.",
+      "cover": "",
+      "background": "galaxia",
+      "accent": "",
+      "order": 8
+    },
+    {
+      "sectionId": "especiales",
+      "name": "Ediciones especiales",
+      "description": "Fotografías para reconstruir y cromos únicos.",
+      "cover": "",
+      "background": "oro",
+      "accent": "",
+      "order": 9
+    },
+    {
+      "sectionId": "secreta",
+      "name": "Colección secreta",
+      "description": "Se abre para quienes completan los siete integrantes.",
+      "cover": "",
+      "background": "noche",
+      "accent": "",
+      "order": 10
+    }
+  ],
+  "pages": [
+    {
+      "pageId": "historia-1",
+      "sectionId": "historia",
+      "title": "El comienzo",
+      "description": "BTS (방탄소년단) debutó el 13 de junio de 2013 bajo Big Hit Entertainment con el single álbum «2 Cool 4 Skool» y la canción «No More Dream».",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 0
+    },
+    {
+      "pageId": "historia-2",
+      "sectionId": "historia",
+      "title": "Camino al mundo",
+      "description": "De los primeros premios en Corea a los escenarios y listas internacionales.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 1
+    },
+    {
+      "pageId": "integrante-rm",
+      "sectionId": "integrantes",
+      "title": "RM",
+      "description": "Líder y rapero de BTS. Participa en la composición y producción de gran parte del repertorio del grupo.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "rm",
+      "requiresSectionId": "",
+      "order": 0
+    },
+    {
+      "pageId": "integrante-rm-galeria",
+      "sectionId": "integrantes",
+      "title": "Galería de RM",
+      "description": "Pega aquí tus cromos favoritos.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas",
+        "corazones"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 1
+    },
+    {
+      "pageId": "integrante-jin",
+      "sectionId": "integrantes",
+      "title": "Jin",
+      "description": "Vocalista de BTS y el integrante de mayor edad del grupo.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "jin",
+      "requiresSectionId": "",
+      "order": 2
+    },
+    {
+      "pageId": "integrante-jin-galeria",
+      "sectionId": "integrantes",
+      "title": "Galería de Jin",
+      "description": "Pega aquí tus cromos favoritos.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas",
+        "corazones"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 3
+    },
+    {
+      "pageId": "integrante-suga",
+      "sectionId": "integrantes",
+      "title": "SUGA",
+      "description": "Rapero, compositor y productor de BTS. También publica música en solitario con el nombre Agust D.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "suga",
+      "requiresSectionId": "",
+      "order": 4
+    },
+    {
+      "pageId": "integrante-suga-galeria",
+      "sectionId": "integrantes",
+      "title": "Galería de SUGA",
+      "description": "Pega aquí tus cromos favoritos.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas",
+        "corazones"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 5
+    },
+    {
+      "pageId": "integrante-jhope",
+      "sectionId": "integrantes",
+      "title": "j-hope",
+      "description": "Rapero y bailarín principal de BTS.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "jhope",
+      "requiresSectionId": "",
+      "order": 6
+    },
+    {
+      "pageId": "integrante-jhope-galeria",
+      "sectionId": "integrantes",
+      "title": "Galería de j-hope",
+      "description": "Pega aquí tus cromos favoritos.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas",
+        "corazones"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 7
+    },
+    {
+      "pageId": "integrante-jimin",
+      "sectionId": "integrantes",
+      "title": "Jimin",
+      "description": "Vocalista y bailarín de BTS.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "jimin",
+      "requiresSectionId": "",
+      "order": 8
+    },
+    {
+      "pageId": "integrante-jimin-galeria",
+      "sectionId": "integrantes",
+      "title": "Galería de Jimin",
+      "description": "Pega aquí tus cromos favoritos.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas",
+        "corazones"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 9
+    },
+    {
+      "pageId": "integrante-v",
+      "sectionId": "integrantes",
+      "title": "V",
+      "description": "Vocalista de BTS.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "v",
+      "requiresSectionId": "",
+      "order": 10
+    },
+    {
+      "pageId": "integrante-v-galeria",
+      "sectionId": "integrantes",
+      "title": "Galería de V",
+      "description": "Pega aquí tus cromos favoritos.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas",
+        "corazones"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 11
+    },
+    {
+      "pageId": "integrante-jk",
+      "sectionId": "integrantes",
+      "title": "Jung Kook",
+      "description": "Vocalista principal de BTS y el integrante más joven del grupo.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "jk",
+      "requiresSectionId": "",
+      "order": 12
+    },
+    {
+      "pageId": "integrante-jk-galeria",
+      "sectionId": "integrantes",
+      "title": "Galería de Jung Kook",
+      "description": "Pega aquí tus cromos favoritos.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas",
+        "corazones"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 13
+    },
+    {
+      "pageId": "personajes-1",
+      "sectionId": "personajes",
+      "title": "BT21",
+      "description": "Personajes creados en 2017 por los integrantes de BTS junto a LINE FRIENDS.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 0
+    },
+    {
+      "pageId": "personajes-2",
+      "sectionId": "personajes",
+      "title": "BT21 y TinyTAN",
+      "description": "TinyTAN son los personajes animados inspirados en los siete integrantes.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 1
+    },
+    {
+      "pageId": "albumes-1",
+      "sectionId": "albumes",
+      "title": "2013 – 2015",
+      "description": "Los primeros años: la trilogía escolar y el inicio de «The Most Beautiful Moment in Life».",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 0
+    },
+    {
+      "pageId": "albumes-2",
+      "sectionId": "albumes",
+      "title": "2016 – 2018",
+      "description": "De «Wings» a la serie «Love Yourself».",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 1
+    },
+    {
+      "pageId": "albumes-3",
+      "sectionId": "albumes",
+      "title": "2019 – 2022",
+      "description": "«Map of the Soul», «BE» y «Proof».",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 2
+    },
+    {
+      "pageId": "canciones-1",
+      "sectionId": "canciones",
+      "title": "Canciones · 2013 – 2017",
+      "description": "Las canciones que abrieron el camino.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 0
+    },
+    {
+      "pageId": "canciones-2",
+      "sectionId": "canciones",
+      "title": "Canciones · 2018 – 2021",
+      "description": "Éxitos que dieron la vuelta al mundo.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 1
+    },
+    {
+      "pageId": "tours-1",
+      "sectionId": "tours",
+      "title": "Giras · 2014 – 2017",
+      "description": "Los primeros grandes escenarios.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 0
+    },
+    {
+      "pageId": "tours-2",
+      "sectionId": "tours",
+      "title": "Giras · 2018 – 2022",
+      "description": "Estadios llenos de luces moradas.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 1
+    },
+    {
+      "pageId": "peru-1",
+      "sectionId": "peru",
+      "title": "BTS en Perú",
+      "description": "Escribe aquí tu historia con BTS en Perú y sube tus propias fotos desde el editor.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "corazones",
+        "estrellas"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 0
+    },
+    {
+      "pageId": "momentos-1",
+      "sectionId": "momentos",
+      "title": "Momentos especiales",
+      "description": "Instantes que hicieron historia.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "estrellas"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 0
+    },
+    {
+      "pageId": "photocards-1",
+      "sectionId": "photocards",
+      "title": "Photocards I",
+      "description": "Photocards holográficas de colección.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "destellos"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 0
+    },
+    {
+      "pageId": "photocards-2",
+      "sectionId": "photocards",
+      "title": "Photocards II",
+      "description": "Photocards holográficas de colección.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "destellos"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 1
+    },
+    {
+      "pageId": "especiales-1",
+      "sectionId": "especiales",
+      "title": "Universo morado",
+      "description": "Reúne las seis piezas para reconstruir la imagen.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "destellos"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 0
+    },
+    {
+      "pageId": "especiales-2",
+      "sectionId": "especiales",
+      "title": "Edición limitada",
+      "description": "Cromos numerados de edición especial.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "destellos",
+        "estrellas"
+      ],
+      "memberId": "",
+      "requiresSectionId": "",
+      "order": 1
+    },
+    {
+      "pageId": "secreta-1",
+      "sectionId": "secreta",
+      "title": "I purple you",
+      "description": "Una fotografía secreta en cuatro piezas.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "corazones",
+        "destellos"
+      ],
+      "memberId": "",
+      "requiresSectionId": "integrantes",
+      "order": 0
+    },
+    {
+      "pageId": "secreta-2",
+      "sectionId": "secreta",
+      "title": "Tesoros legendarios",
+      "description": "Los cromos más difíciles de toda la colección.",
+      "background": "",
+      "accent": "",
+      "image": "",
+      "decorations": [
+        "destellos"
+      ],
+      "memberId": "",
+      "requiresSectionId": "integrantes",
+      "order": 1
+    }
+  ],
+  "members": [
+    {
+      "memberId": "rm",
+      "stageName": "RM",
+      "fullName": "Kim Nam-joon",
+      "birth": "12 de septiembre de 1994",
+      "bio": "Líder y rapero de BTS. Participa en la composición y producción de gran parte del repertorio del grupo.",
+      "activities": "Rapero, compositor y productor.",
+      "facts": "Es el líder del grupo desde su debut en 2013.",
+      "projects": "RM (mixtape, 2015), mono. (2018), Indigo (2022), Right Place, Wrong Person (2024).",
+      "photo": ""
+    },
+    {
+      "memberId": "jin",
+      "stageName": "Jin",
+      "fullName": "Kim Seok-jin",
+      "birth": "4 de diciembre de 1992",
+      "bio": "Vocalista de BTS y el integrante de mayor edad del grupo.",
+      "activities": "Cantante y compositor.",
+      "facts": "Entre sus canciones en solitario dentro del grupo están «Awake», «Epiphany» y «Moon».",
+      "projects": "The Astronaut (2022), Happy (2024).",
+      "photo": ""
+    },
+    {
+      "memberId": "suga",
+      "stageName": "SUGA",
+      "fullName": "Min Yoon-gi",
+      "birth": "9 de marzo de 1993",
+      "bio": "Rapero, compositor y productor de BTS. También publica música en solitario con el nombre Agust D.",
+      "activities": "Rapero, compositor y productor.",
+      "facts": "Nació en Daegu, Corea del Sur.",
+      "projects": "Agust D (2016), D-2 (2020), D-DAY (2023).",
+      "photo": ""
+    },
+    {
+      "memberId": "jhope",
+      "stageName": "j-hope",
+      "fullName": "Jung Ho-seok",
+      "birth": "18 de febrero de 1994",
+      "bio": "Rapero y bailarín principal de BTS.",
+      "activities": "Rapero, bailarín y compositor.",
+      "facts": "Nació en Gwangju, Corea del Sur.",
+      "projects": "Hope World (2018), Jack in the Box (2022), HOPE ON THE STREET VOL.1 (2024).",
+      "photo": ""
+    },
+    {
+      "memberId": "jimin",
+      "stageName": "Jimin",
+      "fullName": "Park Ji-min",
+      "birth": "13 de octubre de 1995",
+      "bio": "Vocalista y bailarín de BTS.",
+      "activities": "Cantante y bailarín.",
+      "facts": "Nació en Busan, Corea del Sur. «Like Crazy» llegó al n.º 1 del Billboard Hot 100 en 2023.",
+      "projects": "FACE (2023), MUSE (2024).",
+      "photo": ""
+    },
+    {
+      "memberId": "v",
+      "stageName": "V",
+      "fullName": "Kim Tae-hyung",
+      "birth": "30 de diciembre de 1995",
+      "bio": "Vocalista de BTS.",
+      "activities": "Cantante y compositor.",
+      "facts": "Nació en Daegu, Corea del Sur. Popularizó la expresión «I purple you» (보라해) en 2016.",
+      "projects": "Layover (2023).",
+      "photo": ""
+    },
+    {
+      "memberId": "jk",
+      "stageName": "Jung Kook",
+      "fullName": "Jeon Jung-kook",
+      "birth": "1 de septiembre de 1997",
+      "bio": "Vocalista principal de BTS y el integrante más joven del grupo.",
+      "activities": "Cantante y bailarín.",
+      "facts": "Nació en Busan, Corea del Sur. «Seven» debutó en el n.º 1 del Billboard Hot 100 en 2023.",
+      "projects": "GOLDEN (2023).",
+      "photo": ""
+    }
+  ]
+}

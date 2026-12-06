@@ -1,0 +1,1 @@
+Coloca aquí las imágenes de especiales y úsalas en el editor con la ruta assets/especiales/archivo.jpg

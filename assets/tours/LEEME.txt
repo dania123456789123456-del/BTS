@@ -1,0 +1,1 @@
+Coloca aquí las imágenes de tours y úsalas en el editor con la ruta assets/tours/archivo.jpg

@@ -1,0 +1,56 @@
+{
+  "packTypes": [
+    {
+      "packTypeId": "clasico",
+      "name": "Sobre clásico",
+      "design": "clasico",
+      "size": 5,
+      "weights": {
+        "normal": 70,
+        "especial": 20,
+        "raro": 8,
+        "epico": 1.7,
+        "legendario": 0.3
+      }
+    },
+    {
+      "packTypeId": "morado",
+      "name": "Sobre morado especial",
+      "design": "morado",
+      "size": 5,
+      "weights": {
+        "normal": 50,
+        "especial": 30,
+        "raro": 14,
+        "epico": 5,
+        "legendario": 1
+      }
+    },
+    {
+      "packTypeId": "holografico",
+      "name": "Sobre holográfico",
+      "design": "holografico",
+      "size": 5,
+      "weights": {
+        "normal": 30,
+        "especial": 35,
+        "raro": 22,
+        "epico": 10,
+        "legendario": 3
+      }
+    },
+    {
+      "packTypeId": "limitada",
+      "name": "Sobre edición limitada",
+      "design": "limitada",
+      "size": 5,
+      "weights": {
+        "normal": 10,
+        "especial": 30,
+        "raro": 30,
+        "epico": 22,
+        "legendario": 8
+      }
+    }
+  ]
+}

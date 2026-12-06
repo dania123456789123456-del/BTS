@@ -1,0 +1,1 @@
+Coloca aquí las imágenes de albumes y úsalas en el editor con la ruta assets/albumes/archivo.jpg

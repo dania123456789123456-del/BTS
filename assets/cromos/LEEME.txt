@@ -1,0 +1,1 @@
+Coloca aquí las imágenes de cromos y úsalas en el editor con la ruta assets/cromos/archivo.jpg
